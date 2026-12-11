@@ -1,6 +1,5 @@
 # EVAP Explorer — Version 6
 
-## Update from Version 5
 Stop the app and copy the new `app.R` over your existing `evap_explorer/app.R`. Have `evap_data.rds` and `extreme_data.rds`. Run from the tidy_evap project root:
 
 ```r
@@ -24,11 +23,10 @@ For a fresh installation, copy all four source files into `evap_explorer/`, then
 - Optional Plotly zoom/hover, plus 300-dpi PNG download. Plot is rendered with ggplot2; interactive conversion may differ slightly in appearance.
 - The plot gallery, main explorer, extreme and annual tabs are retained; the second tab is expanded in Version 6.
 
-## Spatial metrics explorer (Version 6)
+## Spatial metrics explorer 
 - The second tab offers RMSE, MAE, Pearson correlation, bias and Nash–Sutcliffe efficiency, all at the sidebar resolution. NSE compares squared error against observed variability and is undefined for constant observations or fewer than two periods.
 - Mean daily evaporation, mean monthly total, mean annual total and total evaporation over selected dates use their own defined temporal resolution. The monthly/annual coverage control remains visible even when the sidebar resolution is daily. Mean monthly/annual totals average the accepted calendar-period sums, not daily rates. Total over selected dates is a partial total when observations are missing.
 - Extreme-flagged days, ExEvE days, observed ExEvE onsets and ExEvE frequency use original flags and common valid classified days. Onsets count observed FALSE-to-TRUE event transitions with consecutive dates and known flags for both datasets; missing-day and left-censored starts are not inferred. The full record supplies the preceding day at the date-filter boundary. Counts depend on available record length; frequency uses common classified days as denominator. The coverage filter does not apply to extreme indicators.
 - Evaporation and extreme metrics support FLUXNET, GLEAM and signed GLEAM minus FLUXNET. Frequency differences are percentage points. The table shows both values, difference and sample support, and can be downloaded as CSV. Skill metrics show the full evaluation table. Relative quantile classes are recalculated for unsigned amounts/counts and errors; differences use signed colors; correlation and NSE have fixed classes. No-data stations stay grey. Compare numeric values rather than colors across selections.
 - No new dependencies or prepared data. Previous tabs are retained.
 
-Reviewed statically; R and a live Shiny browser were unavailable in the authoring environment. Test locally before deployment.
