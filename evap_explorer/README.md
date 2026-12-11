@@ -1,4 +1,4 @@
-# EVAP Explorer — Version 6
+# EVAP Explorer
 
 Stop the app and copy the new `app.R` over your existing `evap_explorer/app.R`. Have `evap_data.rds` and `extreme_data.rds`. Run from the tidy_evap project root:
 
